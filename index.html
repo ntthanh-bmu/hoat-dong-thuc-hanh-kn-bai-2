@@ -78,7 +78,7 @@ body.lan3-done .post-card .gv-answer{display:block}
   <h1>Bài 2 — Kiểm nghiệm thuốc tiêm Vitamin B12</h1>
   <p>Thuốc tiêm cyanocobalamin 1000 µg/ml · Clip không có tiếng, hãy đọc phụ đề · Số liệu trong clip là ví dụ minh họa</p>
   <p style="font-weight:700;margin-top:8px">Hoàn thành hoạt động này trước buổi thực nghiệm trên lớp. Bạn phải trả lời đầy đủ câu hỏi của cả 6 chỉ tiêu, câu tổng hợp và hoạt động Post-test.</p>
-  <p>Hãy xem clip, chọn các khung hình có lỗi sai trong thao tác, kỹ thuật hoặc quá trình đánh giá, rồi điền lỗi sai phát hiện và cách chỉnh sửa cho từng khung đã chọn. Đáp án sẽ được thảo luận trên lớp.</p>
+  <p>Hãy xem clip, chọn các khung hình hoặc bước có lỗi sai trong thao tác, kỹ thuật hoặc quá trình đánh giá, rồi điền lỗi sai phát hiện và cách chỉnh sửa cho từng lựa chọn. Đáp án sẽ được thảo luận trên lớp.</p>
   <span class="badge">Chế độ giáo viên — đáp án mẫu đang hiện</span>
 </header>
 <nav id="nav"></nav>
@@ -106,16 +106,16 @@ const DATA=[
           [["bang den truoc","nguoc thu tu","sai thu tu","den truoc trang"],["bang trang truoc","trang truoc","trang roi den","trang truoc den sau"]]],
  verdictKeys:[["dat"],["1/40","1 trong 40","mot trong 40"],["khong qua"]],
  model:"<ul><li><b>Thao tác đúng — khung 2.2:</b> lấy ngẫu nhiên đủ 20 đơn vị, rửa sạch và làm khô bên ngoài ống.</li><li><b>Thao tác sai 1 — khung 2.3:</b> lắc mạnh tạo bọt khí rồi soi ngay, bọt khí dễ nhầm với tiểu phân; sửa lại là lắc nhẹ hay lộn đi, lộn lại chậm, tránh tạo bọt khí.</li><li><b>Thao tác sai 2 — khung 2.4:</b> soi bảng đen trước, bảng trắng sau là ngược thứ tự; sửa lại là quan sát khoảng 5 giây trước bảng trắng rồi lặp lại trước bảng đen.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> lần đầu 1/20 phải thử lại 20 đơn vị khác; tổng 1/40, không quá một đơn vị trong 40 nên đạt.</li></ul>"},
-{id:3,title:"Chỉ tiêu 3 — Giới hạn thể tích",video:"clip-chi-tieu-3.mp4",
+{id:3,title:"Chỉ tiêu 3 — Giới hạn thể tích",video:"clip-chi-tieu-3.mp4",stepMode:true,
  req:"Yêu cầu: tổng thể tích 5 ống không dưới tổng thể tích ghi trên nhãn. Dùng bơm tiêm khô, sạch, dung tích không lớn hơn 3 lần thể tích cần đo, kim số 21 dài không quá 2,5 cm; đẩy hết không khí; chuyển vào ống đong 10 ml khô, sạch, chuẩn hóa, để lại không bơm hết lượng thuốc còn trong kim.",
- frames:[["3.1","Thẻ chỉ tiêu, bơm tiêm và ống đong"],["3.2","Chuẩn bị 5 ống, 5 bơm tiêm, kim 21"],["3.3","Hút thuốc, đẩy hết không khí"],["3.4","Chuyển thuốc vào ống đong 25 ml"],["3.5","Bơm cạn cả thuốc còn trong kim"],["3.6","Đọc thể tích cộng dồn đến 5,19 ml"],["3.7","Ghi sổ: tổng 5,19 ml, nhãn 5,00 ml"]],
- correct:"3.3",wrong:["3.4","3.5"],
+ frames:[["1","Chuẩn bị 5 ống thuốc và 5 bơm tiêm"],["2","Lấy toàn bộ thuốc vào bơm tiêm, đẩy hết không khí"],["3","Chuyển thuốc vào ống đong, để lại lượng thuốc còn trong kim"],["4","Đo riêng từng ống còn lại"],["5","Cộng kết quả của 5 ống"],["6","Đối chiếu tổng thể tích với yêu cầu"],["7","Kết luận và ghi kết quả vào phiếu"]],
+ correct:"2",wrong:["3","4"],
  missingOpts:["Chưa đẩy hết không khí trong bơm tiêm và kim","Chưa lấy đủ 5 ống để thử","Không thiếu bước nào"],missingOk:2,
- hint:"Chú ý dung tích ghi trên ống đong so với quy định, và giọt thuốc còn lại trong kim lúc chuyển thuốc.",
+ hint:"Chú ý dung tích ghi trên ống đong so với quy định, và cách thu tổng thể tích của 5 ống.",
  errKeys:[[["25 ml","ong dong 25","dung tich ong dong"],["10 ml","ong dong 10"]],
-          [["trong kim","bom can","bom het","day het co","giot cuoi"],["de lai","khong bom het","giu lai","chua lai"]]],
- verdictKeys:[["dat"],["5,19","5.19"],["5,00","5.00","ghi nhan","khong duoi"]],
- model:"<ul><li><b>Thao tác đúng — khung 3.3:</b> lấy toàn bộ thuốc vào bơm tiêm và đẩy hết không khí trong bơm tiêm và kim.</li><li><b>Thao tác sai 1 — khung 3.4:</b> dùng ống đong 25 ml; sửa lại là dùng ống đong 10 ml khô, sạch, chuẩn hóa, thể tích đo chiếm tối thiểu 40% thang đo.</li><li><b>Thao tác sai 2 — khung 3.5:</b> bơm cạn cả lượng thuốc còn trong kim; sửa lại là để lại, không bơm hết lượng thuốc còn trong kim.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> tổng 5,19 ml không dưới tổng ghi nhãn 5,00 ml nên đạt.</li></ul>"},
+          [["do rieng","tung ong","do ra","cong tung"],["gop","cung mot ong dong","tong the tich","chuyen lan luot"]]],
+ verdictKeys:[["dat"],["5,12","5.12"],["5,00","5.00","ghi nhan","khong duoi"]],
+ model:"<ul><li><b>Thao tác đúng — Bước 2:</b> lấy toàn bộ thuốc vào bơm tiêm và đẩy hết không khí trong bơm tiêm và kim.</li><li><b>Thao tác sai 1 — Bước 3:</b> dùng ống đong 25 ml; sửa lại là dùng ống đong 10 ml khô, sạch, có vạch chia phù hợp và đã chuẩn hóa, thể tích đo chiếm tối thiểu 40% thang đo.</li><li><b>Thao tác sai 2 — Bước 4:</b> đo riêng từng ống, đổ ra rồi cộng kết quả; sửa lại là chuyển lần lượt thuốc của cả 5 ống vào cùng một ống đong để đo tổng thể tích gộp, mỗi lần để lại lượng thuốc còn trong kim.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> tổng 5,12 ml không dưới tổng ghi nhãn 5,00 ml nên đạt.</li></ul>"},
 {id:4,title:"Chỉ tiêu 4 — pH",video:"clip-chi-tieu-4.mp4",
  req:"Yêu cầu: pH 4,00–6,00. Đo trên pH kế với cặp điện cực Calomel – thủy tinh; thể tích dung dịch đo khoảng 10 ml, mẫu đo lấy từ mẫu thử nghiệm độ đồng đều thể tích.",
  frames:[["4.1","Thẻ chỉ tiêu, pH kế và điện cực"],["4.2","Mẫu đo khoảng 10 ml từ mẫu thử thể tích"],["4.3","Nhúng điện cực vào ống thuốc 1 ml"],["4.4","Đo trong cốc 10 ml, màn hình 5,24"],["4.5","Ghi sổ tay: pH = 5,2"],["4.6","Đối chiếu 5,24 với giới hạn 4,00–6,00"]],
@@ -162,16 +162,16 @@ DATA.forEach(d=>{
    <h2>${d.title}</h2><div class="req">${d.req}</div>
    <video controls preload="metadata" playsinline src="${d.video}"></video>
    <div class="quiz">
-    <p class="debai">Hãy xem clip ${d.title.toLowerCase()}, chọn các khung hình có lỗi sai trong thao tác, kỹ thuật hoặc quá trình đánh giá, rồi điền lỗi sai phát hiện và cách chỉnh sửa cho từng khung đã chọn:</p>
-    <button class="reveal-frames" type="button" aria-expanded="false">Hãy chọn khung hình có lỗi sai</button>
+    <p class="debai">Hãy xem clip ${d.title.toLowerCase()}, chọn các khung hình hoặc bước có lỗi sai trong thao tác, kỹ thuật hoặc quá trình đánh giá, rồi điền lỗi sai phát hiện và cách chỉnh sửa cho từng lựa chọn:</p>
+    <button class="reveal-frames" type="button" aria-expanded="false">${d.stepMode?"Hãy chọn bước có lỗi sai":"Hãy chọn khung hình có lỗi sai"}</button>
     <div class="frame-picker" hidden>
-      <p><b>1) Tích chọn nút của khung hình có lỗi sai.</b> Số khung tương ứng nhãn nhỏ trong clip.</p>
-      <div class="frame-buttons">${d.frames.map(f=>`<button class="frame-choice" type="button" data-code="${f[0]}" aria-pressed="false">Khung ${f[0]}</button>`).join("")}</div>
+      <p><b>1) Tích chọn nút của ${d.stepMode?"bước":"khung hình"} có lỗi sai.</b> ${d.stepMode?"Số bước tương ứng nhãn “Bước …” trong clip; ngay từ bước chuẩn bị các ống của kiểm nghiệm viên nam đã là Bước 1.":"Số khung tương ứng nhãn nhỏ trong clip."}</p>
+      <div class="frame-buttons">${d.frames.map(f=>`<button class="frame-choice" type="button" data-code="${f[0]}" aria-pressed="false">${d.stepMode?"Bước":"Khung"} ${f[0]}</button>`).join("")}</div>
       <div class="error-details">${d.frames.map(f=>`
         <div class="error-detail" data-code="${f[0]}" hidden>
-          <h3>Khung ${f[0]}</h3>
+          <h3>${d.stepMode?"Bước":"Khung"} ${f[0]}${d.stepMode?" — "+f[1]:""}</h3>
           <label for="err${d.id}-${f[0]}">Lỗi sai phát hiện là gì:</label>
-          <textarea class="error-text" id="err${d.id}-${f[0]}" data-code="${f[0]}" placeholder="Lỗi sai trong khung này là …"></textarea>
+          <textarea class="error-text" id="err${d.id}-${f[0]}" data-code="${f[0]}" placeholder="Lỗi sai trong ${d.stepMode?"bước":"khung"} này là …"></textarea>
           <label for="fix${d.id}-${f[0]}">Cách chỉnh sửa:</label>
           <textarea class="fix-text" id="fix${d.id}-${f[0]}" data-code="${f[0]}" placeholder="Cách thực hiện đúng là …"></textarea>
         </div>`).join("")}
@@ -195,7 +195,7 @@ DATA.forEach(d=>{
   reveal.onclick=()=>{
     picker.hidden=!picker.hidden;
     reveal.setAttribute("aria-expanded",String(!picker.hidden));
-    reveal.textContent=picker.hidden?"Hãy chọn khung hình có lỗi sai":"Ẩn các nút khung hình";
+    reveal.textContent=picker.hidden?(d.stepMode?"Hãy chọn bước có lỗi sai":"Hãy chọn khung hình có lỗi sai"):(d.stepMode?"Ẩn các nút bước":"Ẩn các nút khung hình");
   };
   sec.querySelectorAll(".frame-choice").forEach(btn=>{
     btn.onclick=()=>{
@@ -211,7 +211,7 @@ fin.innerHTML=`<h2>Câu hỏi tổng hợp cuối bài</h2>
 <table><tr><th>Chỉ tiêu</th><th>Kết quả minh họa</th><th>Yêu cầu</th></tr>
 <tr><td>Tính chất</td><td>Trong, màu đỏ</td><td>Trong, màu từ hồng đến đỏ</td></tr>
 <tr><td>Độ trong</td><td>1/40 ống có tiểu phân</td><td>Không quá 1/40</td></tr>
-<tr><td>Giới hạn thể tích</td><td>5,19 ml</td><td>Không dưới 5,00 ml</td></tr>
+<tr><td>Giới hạn thể tích</td><td>5,12 ml</td><td>Không dưới 5,00 ml</td></tr>
 <tr><td>pH</td><td>5,24</td><td>4,00–6,00</td></tr>
 <tr><td>Định tính</td><td>Tỉ số 3,312 và 1,80</td><td>3,15–3,45 và 1,70–1,90</td></tr>
 <tr><td>Định lượng</td><td>100,0%</td><td>95–115%</td></tr></table>
@@ -520,13 +520,13 @@ function grade(d,sec){
   const verTxt=document.getElementById("verTxt"+d.id).value.trim();
   const box=sec.querySelector(".feedback");
   const missing=[];
-  if(st.selected.size===0)missing.push("chọn ít nhất một khung hình có lỗi sai");
+  if(st.selected.size===0)missing.push(d.stepMode?"chọn ít nhất một bước có lỗi sai":"chọn ít nhất một khung hình có lỗi sai");
   const errTxt={},fixTxt={};
   sec.querySelectorAll(".error-text").forEach(t=>{errTxt[t.dataset.code]=t.value.trim();});
   sec.querySelectorAll(".fix-text").forEach(t=>{fixTxt[t.dataset.code]=t.value.trim();});
   st.selected.forEach(code=>{
-    if((errTxt[code]||"").length<8)missing.push("điền lỗi sai phát hiện ở Khung "+code);
-    if((fixTxt[code]||"").length<8)missing.push("điền cách chỉnh sửa ở Khung "+code);
+    if((errTxt[code]||"").length<8)missing.push("điền lỗi sai phát hiện ở "+(d.stepMode?"Bước ":"Khung ")+code);
+    if((fixTxt[code]||"").length<8)missing.push("điền cách chỉnh sửa ở "+(d.stepMode?"Bước ":"Khung ")+code);
   });
   if(miss===undefined)missing.push("chọn bước còn thiếu");
   if(!ver)missing.push("chọn đánh giá đạt/không đạt/thử lại");
@@ -540,9 +540,9 @@ function grade(d,sec){
   st.attempts++;
   const selected=[...st.selected].sort();
   const parts={
-    "chọn đúng các khung hình có lỗi sai":selected.length===d.wrong.length&&d.wrong.every(w=>st.selected.has(w)),
-    "lỗi sai phát hiện ở từng khung đã chọn":d.wrong.every((w,i)=>st.selected.has(w)&&hit(errTxt[w]||"",[d.errKeys[i][0]])),
-    "cách chỉnh sửa ở từng khung đã chọn":d.wrong.every((w,i)=>st.selected.has(w)&&hit(fixTxt[w]||"",[d.errKeys[i][1]])),
+    [d.stepMode?"chọn đúng các bước có lỗi sai":"chọn đúng các khung hình có lỗi sai"]:selected.length===d.wrong.length&&d.wrong.every(w=>st.selected.has(w)),
+    [d.stepMode?"lỗi sai phát hiện ở từng bước đã chọn":"lỗi sai phát hiện ở từng khung đã chọn"]:d.wrong.every((w,i)=>st.selected.has(w)&&hit(errTxt[w]||"",[d.errKeys[i][0]])),
+    [d.stepMode?"cách chỉnh sửa ở từng bước đã chọn":"cách chỉnh sửa ở từng khung đã chọn"]:d.wrong.every((w,i)=>st.selected.has(w)&&hit(fixTxt[w]||"",[d.errKeys[i][1]])),
     "nhận xét bước còn thiếu":Number(miss)===d.missingOk,
     "đánh giá đạt/không đạt kèm căn cứ":ver==="dat"&&hit(verTxt,d.verdictKeys)};
   const allOk=Object.values(parts).every(Boolean);
